@@ -19,6 +19,10 @@ A personal Python repository for practicing coding problems, building logical th
 
 This repository currently contains only this README. I plan to add coding problems, Python solutions, and short explanations of the concepts as I learn and practice.
 
+## GitHub Desktop Fetch Test
+
+This section was added directly to the `main` branch as a separate remote update. Use **Fetch origin** in GitHub Desktop to check whether it detects this new `main` commit and the `feature/hello-world-first-program` branch.
+
 ## Language
 
 Python 3 (PyPy 3)
