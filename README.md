@@ -15,13 +15,13 @@ A personal Python repository for practicing coding problems, building logical th
 
 ## Repository Status
 
-**Started — no Python solution files have been added yet.**
+**Started — Python practice is being added step by step.**
 
-This repository currently contains only this README. I plan to add coding problems, Python solutions, and short explanations of the concepts as I learn and practice.
+The `main` branch currently contains this README. The first Python program is on the `feature/hello-world-first-program` branch. More coding problems, solutions, and explanations will be added as I continue learning and practicing.
 
 ## GitHub Desktop Fetch Test
 
-This section was added directly to the `main` branch as a separate remote update. Use **Fetch origin** in GitHub Desktop to check whether it detects this new `main` commit and the `feature/hello-world-first-program` branch.
+This section was added directly to the `main` branch as a separate remote update. Use **Fetch origin** in GitHub Desktop to check whether it detects the new `main` commit and the `feature/hello-world-first-program` branch.
 
 ## Language
 
